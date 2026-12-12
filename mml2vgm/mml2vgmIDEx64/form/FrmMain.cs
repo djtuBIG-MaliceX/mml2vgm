@@ -3483,7 +3483,7 @@ namespace mml2vgmIDEx64
                     }
 
                     string ext = Path.GetExtension(filename).ToLower();
-                    if (ext == ".gwi" || ext == ".muc" || ext == ".mml" || ext == ".mdl" || ext == ".mus")
+                    if (ext == ".gwi" || ext == ".muc" || ext == ".mml" || ext == ".mdl" || ext == ".mus" || ext == ".sionmml")
                     {
                         OpenFile(filename);
                         continue;
